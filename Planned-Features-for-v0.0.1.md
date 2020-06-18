@@ -39,4 +39,5 @@ The above APIs should be implemented for both CPU and CUDA devices [2].
 References
 
 [1] https://web.stanford.edu/~hastie/Papers/samme.pdf
+
 [2] https://stackoverflow.com/a/12374170
